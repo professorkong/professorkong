@@ -1,32 +1,62 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Kongpob Ontong
-======================================================================================================================================
+<img src="assets/hero.svg" width="100%" alt="Kongpob Ontong, Automation Tester" />
 
-Student at KMITL Information Technology Degree
-----------------------------------------------
+I build automated tests for web applications, mainly with Playwright and TypeScript. My work runs from reading requirements and writing test cases to automating them, running them in CI and reporting the defects they find.
 
-* 🌍  I'm based in Nonthaburi, Thailand
+Based in Nonthaburi, Thailand
 
-<a href="https://www.github.com/professorkong" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/professorkong?logo=github&style=for-the-badge&color=f97316&labelColor=000000" /></a>
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kongpobbbbbb)
 
-### Skills
+## What I do
 
+| Area | How I work |
+| :--- | :--- |
+| **Web UI and E2E** | Playwright suites with the Page Object Model, fixtures and network mocking. My largest suite has more than 1,800 test cases. |
+| **API** | Request and response checks, role permissions, and comparing mock data with the real backend. |
+| **Performance** | k6 scripts for smoke, load, stress, spike and soak tests. |
+| **CI/CD** | GitHub Actions runs on every push, on a schedule and after a deployment, with reports, traces and screenshots for failed tests. |
+| **Test design** | Test cases traced to requirements, UAT documents, clear defect reports and regression tests for fixed bugs. |
 
-<p align="left">
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a><a href="https://www.adobe.com/uk/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/illustrator-colored.svg" width="36" height="36" alt="Illustrator" /></a><a href="https://www.adobe.com/uk/products/premiere.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/premierepro-colored.svg" width="36" height="36" alt="Premiere Pro" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a><a href="https://www.sketch.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sketch-colored.svg" width="36" height="36" alt="Sketch" /></a><a href="https://ethereum.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ethereum-colored.svg" width="36" height="36" alt="Ethereum" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="36" height="36" alt="Google Cloud" /></a>
-</p>
+## Tools
 
+**Test automation**
 
-### Socials
+![Playwright](https://img.shields.io/badge/Playwright-1746C7?style=for-the-badge)
+![Robot Framework](https://img.shields.io/badge/Robot_Framework-1746C7?style=for-the-badge&logo=robotframework&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-1746C7?style=for-the-badge&logo=selenium&logoColor=white)
 
-<p align="left"> <a href="https://discord.com/users/1404_k" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /> </picture> </a> <a href="https://www.facebook.com/kkongpobb/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/professorkong" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/kongpobontong2091" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/kongpobbbbbb" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.x.com/ohnoooooooooo_" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /> </picture> </a></p>
+**API and performance**
 
-### Badges
+![Bruno](https://img.shields.io/badge/Bruno-1746C7?style=for-the-badge&logo=bruno&logoColor=white)
+![k6](https://img.shields.io/badge/k6-1746C7?style=for-the-badge&logo=k6&logoColor=white)
 
-<b>My GitHub Stats</b>
+**Languages and databases**
 
-<a href="http://www.github.com/professorkong"><img src="https://github-readme-stats.vercel.app/api?username=professorkong&show_icons=true&hide=&count_private=true&title_color=ef4444&text_color=facc15&icon_color=f97316&bg_color=000000&hide_border=true&show_icons=true" alt="professorkong's GitHub stats" /></a>
+![TypeScript](https://img.shields.io/badge/TypeScript-1746C7?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-1746C7?style=for-the-badge&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1746C7?style=for-the-badge&logo=python&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-1746C7?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-1746C7?style=for-the-badge&logo=mysql&logoColor=white)
 
-<a href="http://www.github.com/professorkong"><img src="https://github-readme-streak-stats.herokuapp.com/?user=professorkong&stroke=facc15&background=000000&ring=ef4444&fire=ef4444&currStreakNum=facc15&currStreakLabel=ef4444&sideNums=facc15&sideLabels=facc15&dates=facc15&hide_border=true" /></a>
+**CI and workflow**
 
-<a href="https://github.com/professorkong" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=professorkong&langs_count=10&title_color=ef4444&text_color=facc15&icon_color=f97316&bg_color=000000&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1746C7?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-1746C7?style=for-the-badge&logo=git&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-1746C7?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-1746C7?style=for-the-badge&logo=figma&logoColor=white)
+
+## Running
+
+<img src="assets/running.svg" width="100%" alt="Running times: 5K in 18:57 (3:47 per km) and 10K in 38:50 (3:53 per km)" />
+
+## Currently exploring
+
+- Mobile UI testing with Maestro and Android Studio
+- AI-assisted testing with Claude Code and MCP servers
+
+## Education
+
+Information Technology, King Mongkut's Institute of Technology Ladkrabang (KMITL)
+
+---
+
+Most of my recent work is in private repositories. The public ones here are mainly from my university years.
